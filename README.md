@@ -1,16 +1,16 @@
-# MiMo 截图编程助手
+# 算法小助手
 
 在 Windows 上用快捷键截取编程题，交给自己配置的 MiMo 或 Claude 服务生成代码。长题可以分多次截图，生成的代码会复制到剪贴板。
 
-**[下载 Windows 版 ZIP](https://github.com/yvhaaaaan/my_cj/releases/download/v1.0.0/my_cj-windows.zip)** · [查看版本和校验值](https://github.com/yvhaaaaan/my_cj/releases/latest)
+**[下载 Windows 版 ZIP](https://github.com/yvhaaaaan/suanfa-xiaozhushou/releases/download/v1.0.0/suanfa-xiaozhushou-windows.zip)** · [查看版本和校验值](https://github.com/yvhaaaaan/suanfa-xiaozhushou/releases/latest)
 
 请从上面的链接下载程序。GitHub 的 **Code → Download ZIP** 只包含仓库里的文档和配置示例。程序已打包成 EXE，无需另装 Python。
 
 ## 第一次使用
 
-1. 右键点击下载的 ZIP，选择“全部解压”。把 `mimo_helper.exe` 和 `config.json` 放在同一个可写目录。
+1. 右键点击下载的 ZIP，选择“全部解压”。把 `算法小助手.exe` 和 `config.json` 放在同一个可写目录。
 2. 用记事本打开 `config.json`，按下表填写自己使用的服务。保留英文双引号和逗号，密钥前面不加 `Bearer`。
-3. 保存配置并关闭记事本，再双击 `mimo_helper.exe`。程序在后台运行，蓝色图标可能在任务栏右侧的隐藏图标中。
+3. 保存配置并关闭记事本，再双击 `算法小助手.exe`。程序在后台运行，蓝色图标可能在任务栏右侧的隐藏图标中。
 4. 默认使用 MiMo 和 C++。如果用 Claude，首次启动后按 `Ctrl + F7` 切换。程序会记住上次选择的服务和语言。
 
 | 服务 | 在哪填 | 填写内容 |
