@@ -1,0 +1,63 @@
+{
+  "api": {
+    "api_key": "",
+    "base_url": "https://token-plan-cn.xiaomimimo.com/v1",
+    "endpoint": "/chat/completions",
+    "model": "mimo-v2-omni",
+    "timeout_seconds": 300,
+    "temperature": 0.1,
+    "max_tokens": 8192,
+    "token_field": "max_completion_tokens",
+    "extra_headers": {},
+    "extra_body": {}
+  },
+  "claude": {
+    "api_key": "",
+    "base_url": "",
+    "endpoint": "/v1/messages",
+    "model": "claude-opus-4-7",
+    "timeout_seconds": 180,
+    "max_tokens": 8192,
+    "anthropic_version": "2023-06-01",
+    "extra_headers": {},
+    "extra_body": {}
+  },
+  "languages": [
+    "cpp",
+    "c",
+    "python",
+    "java"
+  ],
+  "language_labels": {
+    "cpp": "C++",
+    "c": "C",
+    "python": "Python",
+    "java": "Java"
+  },
+  "initial_language": "cpp",
+  "save_screenshots": true,
+  "screenshots_dir": "screenshots",
+  "output": {
+    "strip_markdown_fences": true,
+    "copy_error_to_clipboard": false,
+    "notifications": false
+  },
+  "prompt": {
+    "system": "You solve programming problems from screenshots. Read the problem statement, infer input/output requirements, constraints, and edge cases. Return a correct solution in the requested programming language. Do not include explanations, Markdown fences, or extra text unless the screenshot explicitly asks for an explanation.",
+    "user": "The screenshot contains a programming problem. Solve it in {language}. Return only the final code that should be copied into the judge/editor."
+  },
+  "typewriter": {
+    "char_delay_ms": 150,
+    "jitter_ms": 100,
+    "newline_delay_ms": 320,
+    "start_delay_ms": 400,
+    "tab_as_spaces": true,
+    "tab_spaces": 4,
+    "max_chars": 20000
+  },
+  "providers": [
+    "mimo",
+    "claude"
+  ],
+  "initial_provider": "mimo"
+}
